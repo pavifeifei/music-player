@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Interactive Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎵 My Music Player</h1>
+    </header>
+
+    <section class="controls">
+      <div class="filter-group">
+        <label>Genre:
+          <select id="genreFilter">
+            <option value="">All</option>
+            <!-- Options dynamically injected -->
+          </select>
+        </label>
+        <label>Artist:
+          <select id="artistFilter">
+            <option value="">All</option>
+            <!-- Options dynamically injected -->
+          </select>
+        </label>
+        <label>Sort By:
+          <select id="sortBy">
+            <option value="title">Title</option>
+            <option value="artist">Artist</option>
+            <option value="album">Album</option>
+            <option value="duration">Duration</option>
+            <option value="playCount">Play Count</option>
+          </select>
+        </label>
+      </div>
+      <input type="text" id="searchBar" placeholder="Search songs..." />
+    </section>
+
+    <section>
+      <h2>Playlist</h2>
+      <div id="playlistGrid" class="grid"></div>
+    </section>
+
+    <aside class="now-playing-container">
+      <div id="nowPlaying" class="now-playing"></div>
+      <div id="recentlyPlayed" class="recently-played"></div>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
